@@ -1,0 +1,246 @@
+    <!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>headerandfooter</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: grey;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+   
+.logo-container {
+  display: flex;        
+  align-items: center; 
+}
+
+
+.logo {
+  height: 50px;
+  width: auto;
+  margin-right: 10px; 
+}
+
+
+.marka-adı {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: inline-block; /* Logo ile aynı satırda kalmasını sağlar */
+  vertical-align: middle; /* Yazıyı logoya hizalar */
+  text-decoration: none;
+}
+
+.marka-adı:hover {
+    color: black;
+    transform: scale(1.1); /* Hafifçe büyütme efekti */
+}
+
+    
+
+    /* menü */
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+
+    @media (max-width: 575px) {
+      header,.footer {
+        background-color: red;
+        flex-direction: column;
+        text-align: center;
+      }
+      nav {
+        margin-top: 10px;
+      }
+      nav a {
+        display: block;
+        margin: 5px 0;
+      }
+    }
+
+
+    @media (min-width: 576px) and (max-width: 767px) {
+      header,.footer {
+        background-color: powderblue;
+        color: black;
+      }
+      nav a {
+        color: black;
+      }
+    }
+
+
+    @media (min-width: 768px) and (max-width: 991px) {
+      header ,.footer {
+        background-color: violet;
+      }
+    }
+
+
+    @media (min-width: 992px) and (max-width: 1199px) {
+      header,.footer {
+        background-color: pink;
+      }
+    }
+
+
+    @media (min-width: 1200px) and (max-width: 1399px) {
+      header,.footer {
+        background-color: blue;
+      }
+    }
+
+
+    @media (min-width: 1400px) {
+      header ,.footer{
+        background-color: yellowgreen;
+        color: black;
+      }
+      nav a {
+        color: black;
+      }
+    }
+
+    .arama {
+        display: flex;
+        align-items: center;
+        background-color: wheat;
+        border: 2px solid black;
+        border-radius: 25px;
+        width: 300px;
+        padding: 5px 10px;
+        position: relative;
+    }
+
+    .arama input {
+        border: none;
+        outline: none;
+        flex: 1;
+        font-size: 16px;
+        background-color: transparent;
+    }
+    .arama button {
+        background-color: black;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        border-radius: 15px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .arama button:hover {
+        background-color: grey;
+    }
+
+    .footer {
+      background-color: grey;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    .footer .iletisim, .footer .sosyal-medya {
+      margin-bottom: 15px;
+    }
+  </style>
+
+ 
+</head>
+<body>
+
+     <header>
+    <div class="logo-container">
+        <img src="logo.png" alt="ALEY" class="logo" />
+         <a href="#" class="marka-adı">ALEY</a>
+
+    </div>
+
+    <nav>
+      <a href="#home">Ana Sayfa</a>
+      <a href="#about">Hakkında</a>
+      <a href="#services">Hizmetler</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+
+    <div class="arama">
+    <input type="text" placeholder="Ara..." />
+    <button type="submit">Ara</button>
+
+    </div>
+  </header>
+
+
+    <main>
+        <section id="home">
+            <h1>Ana Sayfa</h1>
+            <p>Burada ana sayfa içeriği yer alacak.</p>
+        </section>
+
+        <section id="about">
+            <h1>Hakkında</h1>
+            <p>Burada hakkında içeriği yer alacak.</p>
+        </section>
+
+        <section id="services">
+            <h1>Hizmetler</h1>
+            <p>Burada hizmetler içeriği yer alacak.</p>
+        </section>
+
+        <section id="contact">
+            <h1>İletişim</h1>
+            <p>Burada iletişim içeriği yer alacak.</p>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+    <div class="iletisim">
+        <h3>İletişim</h3>
+        <p>Email: blabla@gmail.com</p>
+        <p>Telefon: 123-123-12</p>
+    </div>
+
+    <div class="sosyal-medya">
+        <h3>Bizi Takip Edin</h3>
+        <a href="#"><img src="facebook-icon.png" alt="Facebook" /></a>
+        <a href="#"><img src="twitter-icon.png" alt="Twitter" /></a>
+        <a href="#"><img src="instagram-icon.png" alt="Instagram" /></a>
+
+    </div>
+
+    <p>&copy; 2024 Aleyna Çalışma. Tüm hakları saklıdır.</p>  
+</footer>
+  
+</body>
+
+
+
+
+</html>
